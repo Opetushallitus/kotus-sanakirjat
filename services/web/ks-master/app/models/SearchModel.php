@@ -532,9 +532,9 @@ class SearchModel extends Model {
 
 		$query = "";
 		
-		// poistetaan muut erikoismerkit kuin viiva ja heittomerkki / 27.10.2026 OL
-		$keyword = preg_replace('/[^\p{L}\p{N}*?\'\-]/u', '', $keyword);
-		// sallitaan jokerimerkkihaut, mutta tarkistetaan ettei haukuehtoon jäänyt pelkkiä tähtiä / 1.12.2026 OL
+		// poistetaan muut erikoismerkit kuin viiva, heittomerkki ja välilyönti / 7.12.2026 OL
+		$keyword = preg_replace('/[^\p{L}\p{N}*?\'\-\ ]/u', '', $keyword);
+		// sallitaan jokerimerkkihaut, mutta tarkistetaan ettei hakuehtoon jäänyt pelkkiä tähtiä
 		if (preg_match('/^[\*]+$/', $keyword)) { $keyword = ''; }
 		// Replace * => .* and ? => . for regular expression search.
 		$keyword = str_replace(['*', '?'],['.*', '.'], $keyword);
