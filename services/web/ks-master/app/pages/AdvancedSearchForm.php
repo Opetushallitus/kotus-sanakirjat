@@ -46,7 +46,7 @@ $searchmode = "advsearch";
 if (isset($_SESSION['advsearchtype']) && $_SESSION['advsearchtype'] == "kwicsearch") {
 	$searchmode = "kwicsearch";
 }
-// Edellisten hakuehtojen säilyttäminen lomakkeessa
+// Edellisten hakuehtojen säilyttäminen lomakkeessa 
 if (isset($_SESSION['advsearch'])) {
 	$as_keyword = sanitize_input(strtolower(isset($_SESSION['advsearch']['keyword']) ? $_SESSION['advsearch']['keyword'] : ''), 'string');
 	$as_hwfrom = sanitize_input(isset($_SESSION['advsearch']['hwfrom']) ? $_SESSION['advsearch']['hwfrom'] : '', 'string');
@@ -66,7 +66,7 @@ if (isset($_SESSION['advsearch'])) {
 	<div class="search-form-grid">
 		<label for="search-form-keyword"><?= _("AdvancedSearchForm_Keyword") ?></label>
 		<div>
-			<input type="text" id="search-form-keyword" name="keyword" value="<?= $as_keyword ?>" />
+			<input type="text" id="search-form-keyword" name="keyword" value="" />
 
 				<!-- poistetaan 9.10.2026 jv:
 				aria-required="true" required  
