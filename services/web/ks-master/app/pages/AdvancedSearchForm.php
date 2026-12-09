@@ -46,14 +46,22 @@ $searchmode = "advsearch";
 if (isset($_SESSION['advsearchtype']) && $_SESSION['advsearchtype'] == "kwicsearch") {
 	$searchmode = "kwicsearch";
 }
-// Edellisten hakuehtojen säilyttäminen lomakkeessa 
-if (isset($_SESSION['advsearch'])) {
-	$as_keyword = sanitize_input(strtolower(isset($_SESSION['advsearch']['keyword']) ? $_SESSION['advsearch']['keyword'] : ''), 'string');
-	$as_hwfrom = sanitize_input(isset($_SESSION['advsearch']['hwfrom']) ? $_SESSION['advsearch']['hwfrom'] : '', 'string');
-	$as_tindex = sanitize_input(isset($_SESSION['advsearch']['tindex']) ? $_SESSION['advsearch']['tindex'] : '', 'string');
-	$as_avindex = sanitize_input(isset($_SESSION['advsearch']['avindex']) ? $_SESSION['advsearch']['avindex'] : '', 'string');
+if ($searchmode == "advsearch" && isset($_SESSION['advsearch'])) {
+	// Edellisten hakuehtojen säilyttäminen lomakkeessa
+	$as_keyword = sanitize_input(strtolower($_SESSION['advsearch']['keyword']), 'string', ['escape_html' => true]);
+	$as_hwfrom = sanitize_input($_SESSION['advsearch']['hwfrom'], 'string');
+	$as_tindex = sanitize_input($_SESSION['advsearch']['tindex'], 'string');
+	$as_avindex = sanitize_input($_SESSION['advsearch']['avindex'], 'string');
 	$as_word_group = sanitize_input(isset($_SESSION['advsearch']['word_group']) ? $_SESSION['advsearch']['word_group'] : '', 'string');
 	$as_usage_scope = sanitize_input(isset($_SESSION['advsearch']['usage_scope']) ? $_SESSION['advsearch']['usage_scope'] : '', 'string');
+}
+else {
+	$as_keyword = "";
+	$as_hwfrom = "1";
+	$as_tindex = "";
+	$as_avindex = "";
+	$as_word_group = "";
+	$as_usage_scope = "";
 }
 ?>
 
@@ -66,7 +74,7 @@ if (isset($_SESSION['advsearch'])) {
 	<div class="search-form-grid">
 		<label for="search-form-keyword"><?= _("AdvancedSearchForm_Keyword") ?></label>
 		<div>
-			<input type="text" id="search-form-keyword" name="keyword" value="" />
+			<input type="text" id="search-form-keyword" name="keyword" value="<?= $as_keyword ?>" />
 
 				<!-- poistetaan 9.10.2026 jv:
 				aria-required="true" required  
@@ -74,10 +82,10 @@ if (isset($_SESSION['advsearch'])) {
 				-->
 				
 			<select id="search-form-hwfrom" name="hwfrom">
-				<option value="1"><?= _("AdvancedSearchForm_FromAllWords") ?></option>
-				<option value="2"><?= _("AdvancedSearchForm_FromCompoundParts") ?></option>
-				<option value="3"><?= _("AdvancedSearchForm_FromCompounds") ?></option>
-				<option value="4"><?= _("AdvancedSearchForm_FromNotCompounds") ?></option>
+				<option value="1"<?= $as_hwfrom == "1" ? " selected" : "" ?>><?= _("AdvancedSearchForm_FromAllWords") ?></option>
+				<option value="2"<?= $as_hwfrom == "2" ? " selected" : "" ?>><?= _("AdvancedSearchForm_FromCompoundParts") ?></option>
+				<option value="3"<?= $as_hwfrom == "3" ? " selected" : "" ?>><?= _("AdvancedSearchForm_FromCompounds") ?></option>
+				<option value="4"<?= $as_hwfrom == "4" ? " selected" : "" ?>><?= _("AdvancedSearchForm_FromNotCompounds") ?></option>
 			</select>
 			<a href="./?p=help#hakuohje-hakusanat" target="_blank" 
 			aria-label="<?= _("AdvancedSearchForm_Help") ?> <?= _("Link_OpenNewWin") ?>"
@@ -89,7 +97,7 @@ if (isset($_SESSION['advsearch'])) {
 		<div>
 			<select id="search-form-tindex" name="tindex">
 				<?php foreach ($tindex as $key => $value) {
-					echo "<option value=\"$key\">$value</option>";
+					echo "<option value=\"$key\"<?= $as_tindex == \"$key\" ? \" selected\" : \"\" ?>>$value</option>";
 				} ?>
 			</select>
 		</div>
@@ -97,7 +105,7 @@ if (isset($_SESSION['advsearch'])) {
 		<div>
 			<select id="search-form-avindex" name="avindex">
 				<?php foreach ($avindex as $key => $value) {
-					echo "<option value=\"$key\">$value</option>";
+					echo "<option value=\"$key\"<?= $as_avindex == \"$key\" ? \" selected\" : \"\" ?>>$value</option>";
 				} ?>
 			</select>
 		</div>
@@ -105,7 +113,7 @@ if (isset($_SESSION['advsearch'])) {
 		<div>
 			<select id="search-form-word-group" name="word_group">
 				<?php foreach ($word_groups as $key => $value) {
-					echo "<option value=\"$key\">$value</option>";
+					echo "<option value=\"$key\"<?= $as_word_group == \"$key\" ? \" selected\" : \"\" ?>>$value</option>";
 				} ?>
 			</select>
 		</div>
@@ -114,7 +122,7 @@ if (isset($_SESSION['advsearch'])) {
 		<div>
 			<select id="search-form-usage-scope" name="usage_scope">
 				<?php foreach ($usage_scopes as $key => $value) {
-					echo "<option value=\"$key\">$value</option>";
+					echo "<option value=\"$key\"<?= $as_usage_scope == \"$key\" ? \" selected\" : \"\" ?>>$value</option>";
 				} ?>
 			</select>
 		</div>

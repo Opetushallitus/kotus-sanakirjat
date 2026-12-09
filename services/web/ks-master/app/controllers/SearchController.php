@@ -70,6 +70,10 @@ class SearchController extends Controller {
 		// Uudelleenohjaus siirretty funktion loppuun / 15.10.2020 OL
 		if ($_POST) {
 			$_SESSION['search'] = $_POST;
+			// clear previous advsearch data
+			$_SESSION['advsearch'] = array();
+			// clear previous kwicsearch data
+			$_SESSION['kwicsearch'] = array();
 		}
 
 		// POST-data on tallennettu suoraan sessioon, siksi sanitoidaan
@@ -198,10 +202,10 @@ class SearchController extends Controller {
 		// user won't have to resubmit form data each time when going
 		// back from a word article to the search results list.
 		if ($_POST) {
-			
 			$_SESSION['advsearch'] = $_POST;
+			// clear previous kwicsearch data
+			$_SESSION['kwicsearch'] = array();
 			header("Location: ./?p=advsearchresults");
-			
 		}
 
 		// Set search-type 17.7.2026 jv
@@ -304,6 +308,8 @@ class SearchController extends Controller {
 		// back from a word article to the search results list.
 		if ($_POST) {
 			$_SESSION['kwicsearch'] = $_POST;
+			// clear previous advsearch data
+			$_SESSION['advsearch'] = array();
 			header("Location: ./?p=advkwicresults");
 		}
 		
@@ -461,7 +467,7 @@ class SearchController extends Controller {
 		$this->set("list_id", isset($_GET['list_id']) ? sanitize_input($_GET['list_id'], 'int', ['default' => 1]) : 1);
 		$this->set("sessionid", isset($_GET['existSession']) ? sanitize_input($_GET['existSession'], 'string', ['default' => null]) : null);
 
-		// Get SESSION-parameters
+		// Set SESSION-parameters
 		$this->set("keyword", sanitize_input(strtolower($_SESSION['advsearch']['keyword']), 'string'));
 		$this->set("hwfrom", sanitize_input($_SESSION['advsearch']['hwfrom'], 'string'));
 		$this->set("tindex", sanitize_input($_SESSION['advsearch']['tindex'], 'string'));
