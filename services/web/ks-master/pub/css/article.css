@@ -268,7 +268,18 @@ div.artikkeli + div.artikkeli {
 	display: block;
 }
 /*
-	@rakenne: hv, rn, sv, tv, ltv, uv
+	@rakenne: hv
+	@tyyli: .hakusanaviittaus
+	@kuvaus: Hakusanaviite
+	@ulkoasu: lohko, normaali fontti
+*/
+.hakusanaviittaus {
+	font-style: normal;
+	font-weight: normal;
+	display: block;
+}
+/*
+	@rakenne: rn, sv, tv, ltv, uv
 	@tyyli: .viittaus
 	@kuvaus: Muut viittaukset
 	@ulkoasu: inline, normaali fontti
