@@ -186,7 +186,7 @@ else {
 	<div>&nbsp;</div>
 	<div class="search-form-buttons">
 		<input type="submit" value="<?= _("AdvancedSearchForm_SearchButton") ?>" />
-		<input type="reset" value="<?= _("AdvancedSearchForm_ResetButton") ?>" />
+		<input type="reset" id="search-form-reset" value="<?= _("AdvancedSearchForm_ResetButton") ?>" />
 	</div>
 
 </form>
@@ -205,10 +205,19 @@ else {
 </main>
 
 <script>
-/* Korvaava toiminto  window.onload-eventille. Näitä voi olla useampia päinvastoin kuin window.onload:ia,
-   toimii myös IE:llä (mutta ei muinaisilla versioilla)  */
 /*window.addEventListener("load", function() {
 	var aform = document.getElementById("search-form");
 	lomakekuuntelija(aform);
 });*/
+
+document.getElementById("search-form").addEventListener("reset", (e) => {
+	for (const elem of form.elements) {
+		elem.defaultValue = "";
+		if (elem.type === "checkbox" || elem.type === "radio") {
+			elem.defaultChecked = false;
+		}
+	}
+	form.reset();
+});
+
 </script>
