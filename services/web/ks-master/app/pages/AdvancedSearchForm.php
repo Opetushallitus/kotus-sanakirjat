@@ -97,7 +97,11 @@ else {
 		<div>
 			<select id="search-form-tindex" name="tindex">
 				<?php foreach ($tindex as $key => $value) {
-					echo "<option value=\"$key\"<?= $as_tindex == \"$key\" ? \" selected\" : \"\" ?>>$value</option>";
+					echo "<option value=\"$key\"";
+					if ($as_tindex == "$key") {
+						echo " selected";
+					}
+					echo ">$value</option>";
 				} ?>
 			</select>
 		</div>
@@ -105,7 +109,11 @@ else {
 		<div>
 			<select id="search-form-avindex" name="avindex">
 				<?php foreach ($avindex as $key => $value) {
-					echo "<option value=\"$key\"<?= $as_avindex == \"$key\" ? \" selected\" : \"\" ?>>$value</option>";
+					echo "<option value=\"$key\"";
+					if ($as_avindex == "$key") {
+						echo " selected";
+					}
+					echo ">$value</option>";
 				} ?>
 			</select>
 		</div>
@@ -113,7 +121,11 @@ else {
 		<div>
 			<select id="search-form-word-group" name="word_group">
 				<?php foreach ($word_groups as $key => $value) {
-					echo "<option value=\"$key\"<?= $as_word_group == \"$key\" ? \" selected\" : \"\" ?>>$value</option>";
+					echo "<option value=\"$key\"";
+					if ($as_word_group == "$key") {
+						echo " selected";
+					}
+					echo ">$value</option>";
 				} ?>
 			</select>
 		</div>
@@ -122,7 +134,11 @@ else {
 		<div>
 			<select id="search-form-usage-scope" name="usage_scope">
 				<?php foreach ($usage_scopes as $key => $value) {
-					echo "<option value=\"$key\"<?= $as_usage_scope == \"$key\" ? \" selected\" : \"\" ?>>$value</option>";
+					echo "<option value=\"$key\"";
+					if ($as_usage_scope == "$key") {
+						echo " selected";
+					}
+					echo ">$value</option>";
 				} ?>
 			</select>
 		</div>
