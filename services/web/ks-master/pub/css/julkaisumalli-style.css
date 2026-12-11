@@ -710,8 +710,8 @@ form.hakuruutu input[type=reset], form.hakuruutu button[type=reset]:focus {
 
 .search-form-grid {
 	display: grid;
-	/* grid-template-columns: auto auto; */
-	grid-template-columns: fit-content(12rem) auto !important;
+	/* grid-template-columns: fit-content(12rem) !important; */
+	grid-template-columns: max-content auto !important;
 	align-items: baseline;
 	justify-items: start;
 	grid-column-gap: 1rem;

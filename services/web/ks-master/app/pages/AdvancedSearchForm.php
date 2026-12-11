@@ -211,13 +211,13 @@ else {
 });*/
 
 document.getElementById("search-form").addEventListener("reset", (e) => {
-	for (const elem of form.elements) {
+	for (const elem of e.currentTarget.elements) {
 		elem.defaultValue = "";
 		if (elem.type === "checkbox" || elem.type === "radio") {
 			elem.defaultChecked = false;
 		}
 	}
-	form.reset();
+	e.currentTarget.reset();
 });
 
 </script>
