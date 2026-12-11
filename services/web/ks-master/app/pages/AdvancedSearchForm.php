@@ -211,10 +211,11 @@ else {
 });*/
 
 document.getElementById("search-form").addEventListener("reset", (e) => {
-	for (const elem of e.currentTarget.elements) {
-		elem.defaultValue = "";
-		if (elem.type === "checkbox" || elem.type === "radio") {
-			elem.defaultChecked = false;
+	document.getElementById("search-form-keyword").defaultValue = "";
+	for (const select of e.querySelectorAll("select")) {
+		for (const option of select.options) {
+			option.defaultSelected = false;
+			option.selected = false;
 		}
 	}
 	e.currentTarget.reset();
