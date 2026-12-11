@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Verkkosanakirja\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-18 14:41+0200\n"
-"PO-Revision-Date: 2026-11-18 14:41+0200\n"
+"PO-Revision-Date: 2026-12-11 15:13+0200\n"
 "Last-Translator: Outi Lehtinen <outi.lehtinen@kotus.fi>\n"
 "Language-Team: \n"
 "Language: fi_FI\n"
@@ -96,7 +96,7 @@ msgstr "Ei osumia"
 
 #: app/controllers/SearchController.php:93
 msgid "QuickSearchResults_NoResults_Message"
-msgstr "[Haettua hakusanaa ei löytynyt.]"
+msgstr "Haettua hakusanaa ei löytynyt."
 
 #: app/controllers/SearchController.php:128
 msgid "LinkedArticleNotFound_Caption"
@@ -104,7 +104,7 @@ msgstr "Sana-artikkelia ei löytynyt"
 
 #: app/controllers/SearchController.php:129
 msgid "LinkedArticleNotFound_Message"
-msgstr "[Linkissä on jotain vikaa?]"
+msgstr "Tarkista, ettei linkissä ole ylimääräisiä merkkejä (#). Voit myös tehdä uuden haun hakusanalla."
 
 #: app/controllers/SearchController.php:152
 msgid "Advanced search and browse"
@@ -118,7 +118,7 @@ msgstr "Ei osumia"
 #: app/controllers/SearchController.php:239
 #: app/controllers/SearchController.php:256
 msgid "AdvancedSearchResults_NoResults_Message"
-msgstr "[Hakuehtoihin sopivaa hakusanaa ei löytynyt.]"
+msgstr "Hakuehtoihin sopivaa hakusanaa ei löytynyt."
 
 #: app/controllers/SearchController.php:266
 #: app/controllers/SearchController.php:365
@@ -133,7 +133,7 @@ msgstr "Ei osumia"
 #: app/controllers/SearchController.php:330
 #: app/controllers/SearchController.php:352
 msgid "AdvancedKwicResults_NoResults_Message"
-msgstr "[Haettua sanaa ei löytynyt.]"
+msgstr "Haettua sanaa ei löytynyt."
 
 #: app/models/ArticleModel.php:72 app/models/ArticleModel.php:137
 msgid "ArticleNotFound_Caption"
@@ -141,7 +141,7 @@ msgstr "Sana-artikkelia ei löytynyt"
 
 #: app/models/ArticleModel.php:73 app/models/ArticleModel.php:138
 msgid "ArticleNotFound_Message"
-msgstr "[Tietokantavirhe]"
+msgstr "Jokin meni vikaan. Artikkelia ei voida näyttää."
 
 #: app/pages/Abbreviations.php:16
 msgid "Abbreviations_Caption"
