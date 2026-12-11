@@ -48,12 +48,12 @@ if (isset($_SESSION['advsearchtype']) && $_SESSION['advsearchtype'] == "kwicsear
 }
 if ($searchmode == "advsearch" && isset($_SESSION['advsearch'])) {
 	// Edellisten hakuehtojen säilyttäminen lomakkeessa
-	$as_keyword = sanitize_input(strtolower($_SESSION['advsearch']['keyword']), 'string', ['escape_html' => true]);
-	$as_hwfrom = sanitize_input($_SESSION['advsearch']['hwfrom'], 'string');
-	$as_tindex = sanitize_input($_SESSION['advsearch']['tindex'], 'string');
-	$as_avindex = sanitize_input($_SESSION['advsearch']['avindex'], 'string');
-	$as_word_group = sanitize_input(isset($_SESSION['advsearch']['word_group']) ? $_SESSION['advsearch']['word_group'] : '', 'string');
-	$as_usage_scope = sanitize_input(isset($_SESSION['advsearch']['usage_scope']) ? $_SESSION['advsearch']['usage_scope'] : '', 'string');
+	$as_keyword = isset($_SESSION['advsearch']['keyword']) ? sanitize_input(strtolower($_SESSION['advsearch']['keyword']), 'string', ['escape_html' => true]) : '';
+	$as_hwfrom = isset($_SESSION['advsearch']['hwfrom']) ? sanitize_input($_SESSION['advsearch']['hwfrom'], 'string') : '';
+	$as_tindex = isset($_SESSION['advsearch']['tindex']) ? sanitize_input($_SESSION['advsearch']['tindex'], 'string') : '';
+	$as_avindex = isset($_SESSION['advsearch']['avindex']) ? sanitize_input($_SESSION['advsearch']['avindex'], 'string') : '';
+	$as_word_group = isset($_SESSION['advsearch']['word_group']) ? sanitize_input($_SESSION['advsearch']['word_group'], 'string') : '';
+	$as_usage_scope = isset($_SESSION['advsearch']['usage_scope']) ? sanitize_input($_SESSION['advsearch']['usage_scope'], 'string') : '';
 }
 else {
 	$as_keyword = "";
