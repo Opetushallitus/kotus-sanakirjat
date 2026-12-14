@@ -51,6 +51,11 @@ switch ($page) {
 		new SearchController("showQuickSearchResults");
 		break;
 
+	// PIKAHAKU: ei tuloksia
+	case "noresults":
+		new SearchController("showNoSearchResults");
+		break;
+
 	// TARKENNETTU HAKU: lomake
 	case "advsearchform":
 		new SearchController("showAdvancedSearchForm");
