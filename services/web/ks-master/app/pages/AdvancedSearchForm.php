@@ -213,6 +213,7 @@ else {
 document.getElementById("search-form").addEventListener("reset", (e) => {
 	document.getElementById("search-form-keyword").defaultValue = "";
 	for (const select of e.querySelectorAll("select")) {
+		select.selectedIndex = -1;
 		for (const option of select.options) {
 			option.defaultSelected = false;
 			option.selected = false;
