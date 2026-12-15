@@ -103,6 +103,10 @@ switch ($page) {
 		new PageController("showAbbreviations");
 		break;
 
+	case "kayttoehdot":
+		new PageController("showTermsOfUse");
+		break;
+		
 	// kielen vaihto
 	case "chlang":
 		changeCurrentLocale();

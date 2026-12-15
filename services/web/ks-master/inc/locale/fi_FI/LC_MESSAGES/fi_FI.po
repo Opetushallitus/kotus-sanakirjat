@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Verkkosanakirja\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 15:07+0200\n"
-"PO-Revision-Date: 2026-12-15 15:11+0200\n"
+"POT-Creation-Date: 2026-12-15 15:20+0200\n"
+"PO-Revision-Date: 2026-12-15 15:22+0200\n"
 "Last-Translator: Outi Lehtinen <outi.lehtinen@kotus.fi>\n"
 "Language-Team: \n"
 "Language: fi_FI\n"
@@ -78,9 +78,9 @@ msgstr "Ohjeet"
 msgid "Abbreviations_HTML_Title"
 msgstr "Lyhenteet"
 
-#: app/controllers/PageController.php:220
-msgid "References_HTML_Title"
-msgstr "Lähteet"
+#: app/controllers/PageController.php:199
+msgid "TermsOfUse_HTML_Title"
+msgstr "Käyttöehdot"
 
 #: app/controllers/SearchController.php:32 app/pages/BrowseHeadwords.php:14
 msgid "Browse_headwords"
@@ -285,6 +285,10 @@ msgstr "Haettua hakusanaa ei löytynyt."
 #: app/pages/SysException.php:16
 msgid "SysException_Caption"
 msgstr "Virhe (SysException)"
+
+#: app/pages/TermsOfUse.php:16
+msgid "TermsOfUse_Caption"
+msgstr "Käyttöehdot"
 
 #: app/pages/WordArticle.php:32
 msgid "Article_Viewtype"
@@ -559,9 +563,6 @@ msgstr "kpl"
 
 #~ msgid "Share this dictionary"
 #~ msgstr "Jaa julkaisu"
-
-#~ msgid "References_Caption"
-#~ msgstr "Lähteet"
 
 #~ msgid "Navi_References"
 #~ msgstr "Lähteet"
