@@ -119,14 +119,17 @@ class SearchController extends Controller {
 		
 		// Set a models to be used.
 		$model = $this->setModel("SearchModel");
-		$view  = $this->setView("SearchView");
+		$view  = $this->setView("PageView");
 
 		// Set a page title.
 		$this->set("title", _("QuickSearchResults_NoResults_Caption"));
 
 		// Set last update date from the config.
 		$this->set("last_update", $cfg['KS']['LAST_UPDATE']);
-		
+
+		// Set some scripts being used on the page.
+		$this->set("scripts", array("leftbar.js"));
+
 		// Render a page to the user (except footer).
 		$view->header()->navi();
 		echo "<div class=\"palstat\">";
