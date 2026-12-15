@@ -18,7 +18,10 @@ if (!constant("IN_KS")) die("General error, exiting.");
 <img src="./pub/img/common/kotus-suomi-valkoinen.png" alt="Kotimaisten kielten keskus" width="285" height="50" />
 <p>
 © <?= _("Footer_Kotus") ?> (<a target="_blank" href="<?= _("Footer_Kotus_www") ?>" 
-aria-label="<?= _("Footer_Kotus_www") ?> <?= _("Link_OpenNewWin") ?>"><?= _("Footer_Kotus_www") ?></a>)
+aria-label="<?= _("Footer_Kotus_www") ?> <?= _("Link_OpenNewWin") ?>"><?= _("Footer_Kotus_www_display") ?></a>)<br />
+<?= _("Footer_Kotus_Part_Of_OPH") ?><br />
+<?= _("Footer_OPH") ?> (<a target="_blank" href="<?= _("Footer_OPH_www") ?>" 
+aria-label="<?= _("Footer_OPH_www") ?> <?= _("Link_OpenNewWin") ?>"><?= _("Footer_OPH_www_display") ?></a>)
 </p>
 <p>
 <a target="_blank" href="https://kaino.kotus.fi/tietoja/evasteet.html" 
