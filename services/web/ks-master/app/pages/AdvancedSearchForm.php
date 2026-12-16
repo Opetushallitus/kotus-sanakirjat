@@ -226,5 +226,19 @@ document.getElementById("search-form").addEventListener("reset", (e) => {
 	}
 	lomake.reset();
 });
+document.getElementById("search-form2").addEventListener("reset", (e) => {	
+	const lomake = document.getElementById("search-form2");
+	document.getElementById("search-form-fulltext").defaultValue = "";
+	document.getElementById("search-form-lemma").defaultChecked = false;
+	for ( const select of lomake.querySelectorAll("select")) {
+		select.selectedIndex = -1;
+		for (const option of select.options) {
+			option.defaultSelected = false;
+			option.selected = false;
+		}
+	}
+	lomake.reset();
+});
+
 
 </script>
