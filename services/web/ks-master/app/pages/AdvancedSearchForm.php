@@ -210,16 +210,21 @@ else {
 	lomakekuuntelija(aform);
 });*/
 
-document.getElementById("search-form").addEventListener("reset", (e) => {
+<?php
+// Reset-napin painallus ei palauta arvoja vaan tyhjentää lomakkeen.
+// Käydään läpi vain määrätyt kentät, ettei tyhjätä submit- tai reset-nappeja.
+?>
+document.getElementById("search-form").addEventListener("reset", (e) => {	
+	const lomake = document.getElementById("search-form");
 	document.getElementById("search-form-keyword").defaultValue = "";
-	for (const select of e.querySelectorAll("select")) {
+	for ( const select of lomake.querySelectorAll("select")) {
 		select.selectedIndex = -1;
 		for (const option of select.options) {
 			option.defaultSelected = false;
 			option.selected = false;
 		}
 	}
-	e.currentTarget.reset();
+	lomake.reset();
 });
 
 </script>
