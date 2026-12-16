@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Verkkosanakirja\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 15:20+0200\n"
-"PO-Revision-Date: 2026-12-15 15:22+0200\n"
+"POT-Creation-Date: 2026-12-16 13:40+0200\n"
+"PO-Revision-Date: 2026-12-16 13:42+0200\n"
 "Last-Translator: Outi Lehtinen <outi.lehtinen@kotus.fi>\n"
 "Language-Team: \n"
 "Language: fi_FI\n"
@@ -149,106 +149,110 @@ msgstr "Lyhenteet"
 msgid "AdvancedSearch_Page"
 msgstr "Tarkennettu haku Kielitoimiston sanakirjasta"
 
-#: app/pages/AdvancedSearchForm.php:30 app/pages/AdvancedSearchForm.php:91
-#: app/pages/AdvancedSearchForm.php:92 app/pages/AdvancedSearchForm.php:171
-#: app/pages/AdvancedSearchForm.php:172 app/pages/AdvancedSearchForm.php:181
-#: app/pages/AdvancedSearchForm.php:182 app/pages/Background.php:25
+#: app/pages/AdvancedSearchForm.php:71
+msgid "AdvancedSearchForm_Keyword_Legend"
+msgstr "Hakusanat"
+
+#: app/pages/AdvancedSearchForm.php:77
+msgid "AdvancedSearchChoose"
+msgstr "Valitse"
+
+#: app/pages/AdvancedSearchForm.php:81
+msgid "AdvancedSearchForm_WordGroup"
+msgstr "sanaluokka"
+
+#: app/pages/AdvancedSearchForm.php:94
+msgid "AdvancedSearchForm_UsageScope"
+msgstr "käyttöala"
+
+#: app/pages/AdvancedSearchForm.php:106
+msgid "AdvancedSearchForm_Keyword"
+msgstr "Hae"
+
+#: app/pages/AdvancedSearchForm.php:112
+msgid "AdvancedSearchForm_Keyword_Required"
+msgstr "Kenttää ei voi jättää tyhjäksi."
+
+#: app/pages/AdvancedSearchForm.php:116
+msgid "AdvancedSearchForm_FromAllWords"
+msgstr "kaikista hakusanoista"
+
+#: app/pages/AdvancedSearchForm.php:117
+msgid "AdvancedSearchForm_FromCompoundParts"
+msgstr "vain yhdyssanojen osista"
+
+#: app/pages/AdvancedSearchForm.php:118
+msgid "AdvancedSearchForm_FromCompounds"
+msgstr "vain yhdyssanoista"
+
+#: app/pages/AdvancedSearchForm.php:119
+msgid "AdvancedSearchForm_FromNotCompounds"
+msgstr "vain ei-yhdyssanoista"
+
+#: app/pages/AdvancedSearchForm.php:122 app/pages/AdvancedSearchForm.php:123
+#: app/pages/AdvancedSearchForm.php:124 app/pages/AdvancedSearchForm.php:177
+#: app/pages/AdvancedSearchForm.php:178 app/pages/AdvancedSearchForm.php:179
+#: app/pages/AdvancedSearchForm.php:187 app/pages/AdvancedSearchForm.php:188
+msgid "AdvancedSearchForm_Help"
+msgstr "Ohje"
+
+#: app/pages/AdvancedSearchForm.php:122 app/pages/AdvancedSearchForm.php:123
+#: app/pages/AdvancedSearchForm.php:177 app/pages/AdvancedSearchForm.php:178
+#: app/pages/AdvancedSearchForm.php:187 app/pages/AdvancedSearchForm.php:188
+#: app/pages/AdvancedSearchForm.php:210 app/pages/Background.php:25
 #: pub/Footer.php:21 pub/Footer.php:24 pub/Footer.php:28 pub/Footer.php:29
 #: pub/Footer.php:31 pub/Footer.php:32 pub/Footer.php:45 pub/Footer.php:46
 #: pub/Navi.php:62
 msgid "Link_OpenNewWin"
 msgstr "avautuu uuteen ikkunaan"
 
-#: app/pages/AdvancedSearchForm.php:69
-msgid "AdvancedSearchForm_Keyword_Legend"
-msgstr "Hakusanat"
-
-#: app/pages/AdvancedSearchForm.php:75
-msgid "AdvancedSearchForm_Keyword"
-msgstr "Hae"
-
-#: app/pages/AdvancedSearchForm.php:81
-msgid "AdvancedSearchForm_Keyword_Required"
-msgstr "Kenttää ei voi jättää tyhjäksi."
-
-#: app/pages/AdvancedSearchForm.php:85
-msgid "AdvancedSearchForm_FromAllWords"
-msgstr "kaikista hakusanoista"
-
-#: app/pages/AdvancedSearchForm.php:86
-msgid "AdvancedSearchForm_FromCompoundParts"
-msgstr "vain yhdyssanojen osista"
-
-#: app/pages/AdvancedSearchForm.php:87
-msgid "AdvancedSearchForm_FromCompounds"
-msgstr "vain yhdyssanoista"
-
-#: app/pages/AdvancedSearchForm.php:88
-msgid "AdvancedSearchForm_FromNotCompounds"
-msgstr "vain ei-yhdyssanoista"
-
-#: app/pages/AdvancedSearchForm.php:91 app/pages/AdvancedSearchForm.php:92
-#: app/pages/AdvancedSearchForm.php:93 app/pages/AdvancedSearchForm.php:171
-#: app/pages/AdvancedSearchForm.php:172 app/pages/AdvancedSearchForm.php:173
-#: app/pages/AdvancedSearchForm.php:181 app/pages/AdvancedSearchForm.php:182
-msgid "AdvancedSearchForm_Help"
-msgstr "Ohje"
-
-#: app/pages/AdvancedSearchForm.php:96
+#: app/pages/AdvancedSearchForm.php:127
 msgid "AdvancedSearchForm_TIndex"
-msgstr "Valitse taivutusindeksi"
+msgstr "taivutusindeksi"
 
-#: app/pages/AdvancedSearchForm.php:108
+#: app/pages/AdvancedSearchForm.php:139
 msgid "AdvancedSearchForm_AVIndex"
-msgstr "Valitse astevaihtelu"
+msgstr "astevaihtelu"
 
-#: app/pages/AdvancedSearchForm.php:120
-msgid "AdvancedSearchForm_WordGroup"
-msgstr "Valitse sanaluokka"
-
-#: app/pages/AdvancedSearchForm.php:133
-msgid "AdvancedSearchForm_UsageScope"
-msgstr "Valitse käyttöala"
-
-#: app/pages/AdvancedSearchForm.php:146
+#: app/pages/AdvancedSearchForm.php:152
 msgid "Fill in at least one search field."
 msgstr "Täytä ainakin yksi hakukenttä."
 
-#: app/pages/AdvancedSearchForm.php:149 app/pages/AdvancedSearchForm.php:188
-#: app/pages/AdvancedSearchForm.php:197
+#: app/pages/AdvancedSearchForm.php:155 app/pages/AdvancedSearchForm.php:194
+#: app/pages/AdvancedSearchForm.php:218
 msgid "AdvancedSearchForm_SearchButton"
 msgstr "Hae"
 
-#: app/pages/AdvancedSearchForm.php:150 app/pages/AdvancedSearchForm.php:189
-#: app/pages/AdvancedSearchForm.php:198
+#: app/pages/AdvancedSearchForm.php:156 app/pages/AdvancedSearchForm.php:195
+#: app/pages/AdvancedSearchForm.php:219
 msgid "AdvancedSearchForm_ResetButton"
 msgstr "Tyhjennä"
 
-#: app/pages/AdvancedSearchForm.php:158
+#: app/pages/AdvancedSearchForm.php:164
 msgid "AdvancedSearchForm_FullText_Legend"
 msgstr "Koko teksti"
 
-#: app/pages/AdvancedSearchForm.php:163
+#: app/pages/AdvancedSearchForm.php:169
 msgid "AdvancedSearchForm_FullText"
 msgstr "Hae"
 
-#: app/pages/AdvancedSearchForm.php:166
+#: app/pages/AdvancedSearchForm.php:172
 msgid "AdvancedSearchForm_FullFromAll"
 msgstr "koko tekstistä"
 
-#: app/pages/AdvancedSearchForm.php:167
+#: app/pages/AdvancedSearchForm.php:173
 msgid "AdvancedSearchForm_FullFromDefinitions"
 msgstr "vain selitteistä"
 
-#: app/pages/AdvancedSearchForm.php:168
+#: app/pages/AdvancedSearchForm.php:174
 msgid "AdvancedSearchForm_FullFromExamples"
 msgstr "vain esimerkeistä"
 
-#: app/pages/AdvancedSearchForm.php:175
+#: app/pages/AdvancedSearchForm.php:181
 msgid "The search term must contain at least one character other than * or ?."
 msgstr "Hakuehdon tulee sisältää vähintään yksi muu merkki kuin * tai ?."
 
-#: app/pages/AdvancedSearchForm.php:180
+#: app/pages/AdvancedSearchForm.php:186
 msgid "AdvancedSearchForm_Lemma"
 msgstr "Hae myös taipuneita muotoja"
 

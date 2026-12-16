@@ -18,23 +18,9 @@ if (!constant("IN_KS")) die("General error, exiting.");
 <div class="teksti">
 <h1><?= _("AdvancedSearch_Page") ?></h1>
 
-<details>
-	<summary class="hakuhaitarilabel">Pikaohje</summary>
-	<div>
-	Tarkennetussa haussa voi käyttää niin sanottuja jokerimerkkejä eli kysymysmerkkiä ja tähtimerkkiä. 
-	Kysymysmerkki (?) korvaa minkä tahansa merkin. 
-	Tähtimerkki (*) vastaa mitä tahansa merkkiä tai useamman merkin jonoa. 
-	</p>
-	<p>
-	<a href="./?p=help" target="_blank" 
-	aria-label="Yksityiskohtaiset hakuohjeet, <?= _("Link_OpenNewWin") ?>">Yksityiskohtaiset hakuohjeet</a> (avautuu uuteen ikkunaan)
-	</p>
-	</div>
-</details>
 
-<!-- pois 1.11.2026 JV
-<h2>< ?= _("AdvancedSearchForm_Caption") ? ></h2>
--->
+
+
 
 
 <!-- TARKENNETUN HAUN LOMAKE -->
@@ -42,10 +28,14 @@ if (!constant("IN_KS")) die("General error, exiting.");
 <div class="tabs-container">
 
 <?php
-$searchmode = "advsearch";
+$searchmode = "";
+if (isset($_SESSION['advsearchtype']) && $_SESSION['advsearchtype'] == "advsearch") {
+	$searchmode = "advsearch";
+}
 if (isset($_SESSION['advsearchtype']) && $_SESSION['advsearchtype'] == "kwicsearch") {
 	$searchmode = "kwicsearch";
 }
+
 if ($searchmode == "advsearch" && isset($_SESSION['advsearch'])) {
 	// Edellisten hakuehtojen säilyttäminen lomakkeessa
 	$as_keyword = isset($_SESSION['advsearch']['keyword']) ? sanitize_input(strtolower($_SESSION['advsearch']['keyword']), 'string', ['escape_html' => true]) : '';
@@ -84,6 +74,35 @@ else {
 	<form id="search-form" action="./?p=advsearchresults" method="post">
 	
 	<div class="search-form-grid">
+		<label for="search-form-keyword"><?= _("AdvancedSearchChoose") ?></label>
+		<div>
+			&nbsp;
+		</div>
+		<label for="search-form-word-group"><?= _("AdvancedSearchForm_WordGroup") ?></label>
+		<div>
+			<select id="search-form-word-group" name="word_group">
+				<?php foreach ($word_groups as $key => $value) {
+					echo "<option value=\"$key\"";
+					if ($as_word_group == "$key") {
+						echo " selected";
+					}
+					echo ">$value</option>";
+				} ?>
+			</select>
+		</div>
+
+		<label for="search-form-usage-scope"><?= _("AdvancedSearchForm_UsageScope") ?></label>
+		<div>
+			<select id="search-form-usage-scope" name="usage_scope">
+				<?php foreach ($usage_scopes as $key => $value) {
+					echo "<option value=\"$key\"";
+					if ($as_usage_scope == "$key") {
+						echo " selected";
+					}
+					echo ">$value</option>";
+				} ?>
+			</select>
+		</div>
 		<label for="search-form-keyword"><?= _("AdvancedSearchForm_Keyword") ?></label>
 		<div>
 			<input type="text" id="search-form-keyword" name="keyword" value="<?= $as_keyword ?>" />
@@ -123,31 +142,6 @@ else {
 				<?php foreach ($avindex as $key => $value) {
 					echo "<option value=\"$key\"";
 					if ($as_avindex == "$key") {
-						echo " selected";
-					}
-					echo ">$value</option>";
-				} ?>
-			</select>
-		</div>
-		<label for="search-form-word-group"><?= _("AdvancedSearchForm_WordGroup") ?></label>
-		<div>
-			<select id="search-form-word-group" name="word_group">
-				<?php foreach ($word_groups as $key => $value) {
-					echo "<option value=\"$key\"";
-					if ($as_word_group == "$key") {
-						echo " selected";
-					}
-					echo ">$value</option>";
-				} ?>
-			</select>
-		</div>
-
-		<label for="search-form-usage-scope"><?= _("AdvancedSearchForm_UsageScope") ?></label>
-		<div>
-			<select id="search-form-usage-scope" name="usage_scope">
-				<?php foreach ($usage_scopes as $key => $value) {
-					echo "<option value=\"$key\"";
-					if ($as_usage_scope == "$key") {
 						echo " selected";
 					}
 					echo ">$value</option>";
@@ -203,6 +197,21 @@ else {
 
 </form>
 </details>
+
+<details>
+	<summary class="hakuhaitarilabel">Pikaohje</summary>
+	<div>
+	Tarkennetussa haussa voi käyttää niin sanottuja jokerimerkkejä eli kysymysmerkkiä ja tähtimerkkiä. 
+	Kysymysmerkki (?) korvaa minkä tahansa merkin. 
+	Tähtimerkki (*) vastaa mitä tahansa merkkiä tai useamman merkin jonoa. 
+	</p>
+	<p>
+	<a href="./?p=help" target="_blank" 
+	aria-label="Yksityiskohtaiset hakuohjeet, <?= _("Link_OpenNewWin") ?>">Yksityiskohtaiset hakuohjeet</a> (avautuu uuteen ikkunaan)
+	</p>
+	</div>
+</details>
+
 <!--
 <div>&nbsp;</div>
 <div class="search-form-buttons">
