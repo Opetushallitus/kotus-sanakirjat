@@ -63,7 +63,7 @@ else {
 	$as_word_group = "";
 	$as_usage_scope = "";
 }
-if ($searchmode == "advsearch" && isset($_SESSION['kwicsearch'])) {
+if ($searchmode == "kwicsearch" && isset($_SESSION['kwicsearch'])) {
 	// Edellisten hakuehtojen säilyttäminen lomakkeessa
 	$kwic_fulltext = isset($_SESSION['kwicsearch']['fulltext']) ? sanitize_input($_SESSION['kwicsearch']['fulltext'], 'string') : '';
 	$kwic_fullfrom = isset($_SESSION['kwicsearch']['fullfrom']) ? sanitize_input($_SESSION['kwicsearch']['fullfrom'], 'string') : '';
