@@ -78,31 +78,7 @@ else {
 		<div>
 			&nbsp;
 		</div>
-		<label for="search-form-word-group"><?= _("AdvancedSearchForm_WordGroup") ?></label>
-		<div>
-			<select id="search-form-word-group" name="word_group">
-				<?php foreach ($word_groups as $key => $value) {
-					echo "<option value=\"$key\"";
-					if ($as_word_group == "$key") {
-						echo " selected";
-					}
-					echo ">$value</option>";
-				} ?>
-			</select>
-		</div>
 
-		<label for="search-form-usage-scope"><?= _("AdvancedSearchForm_UsageScope") ?></label>
-		<div>
-			<select id="search-form-usage-scope" name="usage_scope">
-				<?php foreach ($usage_scopes as $key => $value) {
-					echo "<option value=\"$key\"";
-					if ($as_usage_scope == "$key") {
-						echo " selected";
-					}
-					echo ">$value</option>";
-				} ?>
-			</select>
-		</div>
 		<label for="search-form-keyword"><?= _("AdvancedSearchForm_Keyword") ?></label>
 		<div>
 			<input type="text" id="search-form-keyword" name="keyword" value="<?= $as_keyword ?>" />
@@ -123,6 +99,30 @@ else {
 			title="<?= _("AdvancedSearchForm_Help") ?> <?= _("Link_OpenNewWin") ?>">
 				<img src="./pub/img/common/ohjeet.png" alt="<?= _("AdvancedSearchForm_Help") ?>" class="iconimg" />
 			</a>
+		</div>
+		<label for="search-form-word-group"><?= _("AdvancedSearchForm_WordGroup") ?></label>
+		<div>
+			<select id="search-form-word-group" name="word_group">
+				<?php foreach ($word_groups as $key => $value) {
+					echo "<option value=\"$key\"";
+					if ($as_word_group == "$key") {
+						echo " selected";
+					}
+					echo ">$value</option>";
+				} ?>
+			</select>
+		</div>
+		<label for="search-form-usage-scope"><?= _("AdvancedSearchForm_UsageScope") ?></label>
+		<div>
+			<select id="search-form-usage-scope" name="usage_scope">
+				<?php foreach ($usage_scopes as $key => $value) {
+					echo "<option value=\"$key\"";
+					if ($as_usage_scope == "$key") {
+						echo " selected";
+					}
+					echo ">$value</option>";
+				} ?>
+			</select>
 		</div>
 		<label for="search-form-tindex"><?= _("AdvancedSearchForm_TIndex") ?></label>
 		<div>
