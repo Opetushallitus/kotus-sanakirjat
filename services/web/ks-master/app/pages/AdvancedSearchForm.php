@@ -63,6 +63,18 @@ else {
 	$as_word_group = "";
 	$as_usage_scope = "";
 }
+if ($searchmode == "advsearch" && isset($_SESSION['kwicsearch'])) {
+	// Edellisten hakuehtojen säilyttäminen lomakkeessa
+	$kwic_fulltext = isset($_SESSION['kwicsearch']['fulltext']) ? sanitize_input($_SESSION['kwicsearch']['fulltext'], 'string') : '';
+	$kwic_fullfrom = isset($_SESSION['kwicsearch']['fullfrom']) ? sanitize_input($_SESSION['kwicsearch']['fullfrom'], 'string') : '';
+	$kwic_lemma = isset($_SESSION['kwicsearch']['lemma']) ?  1 : 0;
+}
+else {
+	$kwic_fulltext = "";
+	$kwic_fullfrom = "1";
+	$kwic_lemma = "";
+}
+
 ?>
 
 <details name="tabs" class="hakutab"<?php echo $searchmode == "advsearch" ? " open" : ""; ?>>
@@ -161,11 +173,11 @@ else {
 
 	<div>
 		<label for="search-form-fulltext"><?= _("AdvancedSearchForm_FullText") ?></label>
-			<input type="text" id="search-form-fulltext" name="fulltext" />
+			<input type="text" id="search-form-fulltext" name="fulltext" value="<?= $kwic_fulltext ?>" />
 			<select id="search-form-fullfrom" name="fullfrom">
-				<option value="1"><?= _("AdvancedSearchForm_FullFromAll") ?></option>
-				<option value="2"><?= _("AdvancedSearchForm_FullFromDefinitions") ?></option>
-				<option value="3"><?= _("AdvancedSearchForm_FullFromExamples") ?></option>
+				<option value="1"<?= $kwic_fullfrom == "1" ? " selected" : "" ?>><?= _("AdvancedSearchForm_FullFromAll") ?></option>
+				<option value="2"<?= $kwic_fullfrom == "2" ? " selected" : "" ?>><?= _("AdvancedSearchForm_FullFromDefinitions") ?></option>
+				<option value="3"<?= $kwic_fullfrom == "3" ? " selected" : "" ?>><?= _("AdvancedSearchForm_FullFromExamples") ?></option>
 			</select>
 			<a href="./?p=help#hakuohje-kokoteksti" target="_blank" 
 				aria-label="<?= _("AdvancedSearchForm_Help") ?> <?= _("Link_OpenNewWin") ?>" 
@@ -176,7 +188,7 @@ else {
 	</div>
 				
 	<div class="search-form-checkbox">
-		<input type="checkbox" id="search-form-lemma" name="lemma" />
+		<input type="checkbox" id="search-form-lemma" name="lemma"<?= !empty($kwic_lemma) ? " checked" : "" ?> />
 		<label for="search-form-lemma" id="search-form-lemma-label"><?= _("AdvancedSearchForm_Lemma") ?></label>&nbsp;<a href="./?p=help#hakuohje-lemma" 
 				target="_blank" aria-label="<?= _("AdvancedSearchForm_Help") ?> <?= _("Link_OpenNewWin") ?>" 
 				title="<?= _("AdvancedSearchForm_Help") ?> <?= _("Link_OpenNewWin") ?>"><img src="./pub/img/common/ohjeet.png" alt="Ohje" class="iconimg">
