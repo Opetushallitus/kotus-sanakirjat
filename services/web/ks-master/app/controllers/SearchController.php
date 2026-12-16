@@ -93,9 +93,12 @@ class SearchController extends Controller {
 
 		// Ilmoitus, jos hakusanaa ei löydy
 		if ($count == 0) {
-			throw new DICTException(_("QuickSearchResults_NoResults_Caption"), 
+			/*throw new DICTException(_("QuickSearchResults_NoResults_Caption"), 
 				_("QuickSearchResults_NoResults_Message")
-			);
+			);*/
+			$locationref = "Location: ./?p=noresults&notfound=" . urlencode($this->get("keyword"));
+			header($locationref, true, 303);
+    		exit;
 		}
 		
 		// Haetaan ensimmäisen osuman id ja hakusana
@@ -107,6 +110,36 @@ class SearchController extends Controller {
 		if ($_POST) {
 			header($locationref);
 		}
+	}
+
+	// Näytetään ilmoitus, jos pikahaulla ei löydy tuloksia
+	// UUSI FUNKTIO / 14.12.2026 OL
+	public function showNoSearchResults() {
+		global $cfg; // Get global configurations
+		
+		// Set a models to be used.
+		$model = $this->setModel("SearchModel");
+		$view  = $this->setView("PageView");
+
+		// Set a page title.
+		$this->set("title", _("QuickSearchResults_NoResults_Caption"));
+
+		// Set last update date from the config.
+		$this->set("last_update", $cfg['KS']['LAST_UPDATE']);
+
+		// Set some scripts being used on the page.
+		$this->set("scripts", array("leftbar.js"));
+
+		// Render a page to the user (except footer).
+		$view->header()->navi();
+		echo "<div class=\"palstat\">";
+		// vasen palkki
+		$view->leftbar();
+		// oikeassa palkissa sisältö
+		$view->content("NoResults");
+		echo "</div>";
+		$view->footer();
+		
 	}
 
 	// Haetaan artikkeli pikaosoitteen (permalink) perusteella / 30.9.2026 OL

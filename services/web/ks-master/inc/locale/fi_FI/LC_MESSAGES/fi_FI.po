@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Verkkosanakirja\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 14:41+0200\n"
-"PO-Revision-Date: 2026-12-11 15:13+0200\n"
+"POT-Creation-Date: 2026-12-15 15:20+0200\n"
+"PO-Revision-Date: 2026-12-15 15:22+0200\n"
 "Last-Translator: Outi Lehtinen <outi.lehtinen@kotus.fi>\n"
 "Language-Team: \n"
 "Language: fi_FI\n"
@@ -78,60 +78,58 @@ msgstr "Ohjeet"
 msgid "Abbreviations_HTML_Title"
 msgstr "Lyhenteet"
 
-#: app/controllers/PageController.php:220
-msgid "References_HTML_Title"
-msgstr "Lähteet"
+#: app/controllers/PageController.php:199
+msgid "TermsOfUse_HTML_Title"
+msgstr "Käyttöehdot"
 
 #: app/controllers/SearchController.php:32 app/pages/BrowseHeadwords.php:14
 msgid "Browse_headwords"
 msgstr "Selaa hakusanoja aakkosjärjestyksessä"
 
-#: app/controllers/SearchController.php:81
+#: app/controllers/SearchController.php:85
 msgid "Search results"
 msgstr "Hakutulos"
 
-#: app/controllers/SearchController.php:92
+#: app/controllers/SearchController.php:125 app/pages/NoResults.php:14
 msgid "QuickSearchResults_NoResults_Caption"
 msgstr "Ei osumia"
 
-#: app/controllers/SearchController.php:93
-msgid "QuickSearchResults_NoResults_Message"
-msgstr "Haettua hakusanaa ei löytynyt."
-
-#: app/controllers/SearchController.php:128
+#: app/controllers/SearchController.php:165
 msgid "LinkedArticleNotFound_Caption"
 msgstr "Sana-artikkelia ei löytynyt"
 
-#: app/controllers/SearchController.php:129
+#: app/controllers/SearchController.php:166
 msgid "LinkedArticleNotFound_Message"
-msgstr "Tarkista, ettei linkissä ole ylimääräisiä merkkejä (#). Voit myös tehdä uuden haun hakusanalla."
+msgstr ""
+"Tarkista, ettei linkissä ole ylimääräisiä merkkejä (#). Voit myös tehdä "
+"uuden haun hakusanalla."
 
-#: app/controllers/SearchController.php:152
+#: app/controllers/SearchController.php:189
 msgid "Advanced search and browse"
 msgstr "Haku ja selaus"
 
-#: app/controllers/SearchController.php:239
-#: app/controllers/SearchController.php:256
+#: app/controllers/SearchController.php:276
+#: app/controllers/SearchController.php:293
 msgid "AdvancedSearchResults_NoResults_Caption"
 msgstr "Ei osumia"
 
-#: app/controllers/SearchController.php:239
-#: app/controllers/SearchController.php:256
+#: app/controllers/SearchController.php:276
+#: app/controllers/SearchController.php:293
 msgid "AdvancedSearchResults_NoResults_Message"
 msgstr "Hakuehtoihin sopivaa hakusanaa ei löytynyt."
 
-#: app/controllers/SearchController.php:266
-#: app/controllers/SearchController.php:365
+#: app/controllers/SearchController.php:303
+#: app/controllers/SearchController.php:404
 msgid "Advanced search results"
 msgstr "Tarkennetun haun tulokset"
 
-#: app/controllers/SearchController.php:330
-#: app/controllers/SearchController.php:351
+#: app/controllers/SearchController.php:369
+#: app/controllers/SearchController.php:390
 msgid "AdvancedKwicResults_NoResults_Caption"
 msgstr "Ei osumia"
 
-#: app/controllers/SearchController.php:330
-#: app/controllers/SearchController.php:352
+#: app/controllers/SearchController.php:369
+#: app/controllers/SearchController.php:391
 msgid "AdvancedKwicResults_NoResults_Message"
 msgstr "Haettua sanaa ei löytynyt."
 
@@ -151,105 +149,106 @@ msgstr "Lyhenteet"
 msgid "AdvancedSearch_Page"
 msgstr "Tarkennettu haku Kielitoimiston sanakirjasta"
 
-#: app/pages/AdvancedSearchForm.php:30 app/pages/AdvancedSearchForm.php:74
-#: app/pages/AdvancedSearchForm.php:75 app/pages/AdvancedSearchForm.php:138
-#: app/pages/AdvancedSearchForm.php:139 app/pages/AdvancedSearchForm.php:148
-#: app/pages/AdvancedSearchForm.php:149 app/pages/Background.php:25
-#: pub/Footer.php:21 pub/Footer.php:25 pub/Footer.php:26 pub/Footer.php:28
-#: pub/Footer.php:29 pub/Footer.php:42 pub/Footer.php:43 pub/Navi.php:62
+#: app/pages/AdvancedSearchForm.php:30 app/pages/AdvancedSearchForm.php:91
+#: app/pages/AdvancedSearchForm.php:92 app/pages/AdvancedSearchForm.php:171
+#: app/pages/AdvancedSearchForm.php:172 app/pages/AdvancedSearchForm.php:181
+#: app/pages/AdvancedSearchForm.php:182 app/pages/Background.php:25
+#: pub/Footer.php:21 pub/Footer.php:24 pub/Footer.php:28 pub/Footer.php:29
+#: pub/Footer.php:31 pub/Footer.php:32 pub/Footer.php:45 pub/Footer.php:46
+#: pub/Navi.php:62
 msgid "Link_OpenNewWin"
 msgstr "avautuu uuteen ikkunaan"
 
-#: app/pages/AdvancedSearchForm.php:52
+#: app/pages/AdvancedSearchForm.php:69
 msgid "AdvancedSearchForm_Keyword_Legend"
 msgstr "Hakusanat"
 
-#: app/pages/AdvancedSearchForm.php:58
+#: app/pages/AdvancedSearchForm.php:75
 msgid "AdvancedSearchForm_Keyword"
 msgstr "Hae"
 
-#: app/pages/AdvancedSearchForm.php:64
+#: app/pages/AdvancedSearchForm.php:81
 msgid "AdvancedSearchForm_Keyword_Required"
 msgstr "Kenttää ei voi jättää tyhjäksi."
 
-#: app/pages/AdvancedSearchForm.php:68
+#: app/pages/AdvancedSearchForm.php:85
 msgid "AdvancedSearchForm_FromAllWords"
 msgstr "kaikista hakusanoista"
 
-#: app/pages/AdvancedSearchForm.php:69
+#: app/pages/AdvancedSearchForm.php:86
 msgid "AdvancedSearchForm_FromCompoundParts"
 msgstr "vain yhdyssanojen osista"
 
-#: app/pages/AdvancedSearchForm.php:70
+#: app/pages/AdvancedSearchForm.php:87
 msgid "AdvancedSearchForm_FromCompounds"
 msgstr "vain yhdyssanoista"
 
-#: app/pages/AdvancedSearchForm.php:71
+#: app/pages/AdvancedSearchForm.php:88
 msgid "AdvancedSearchForm_FromNotCompounds"
 msgstr "vain ei-yhdyssanoista"
 
-#: app/pages/AdvancedSearchForm.php:74 app/pages/AdvancedSearchForm.php:75
-#: app/pages/AdvancedSearchForm.php:76 app/pages/AdvancedSearchForm.php:138
-#: app/pages/AdvancedSearchForm.php:139 app/pages/AdvancedSearchForm.php:140
-#: app/pages/AdvancedSearchForm.php:148 app/pages/AdvancedSearchForm.php:149
+#: app/pages/AdvancedSearchForm.php:91 app/pages/AdvancedSearchForm.php:92
+#: app/pages/AdvancedSearchForm.php:93 app/pages/AdvancedSearchForm.php:171
+#: app/pages/AdvancedSearchForm.php:172 app/pages/AdvancedSearchForm.php:173
+#: app/pages/AdvancedSearchForm.php:181 app/pages/AdvancedSearchForm.php:182
 msgid "AdvancedSearchForm_Help"
 msgstr "Ohje"
 
-#: app/pages/AdvancedSearchForm.php:79
+#: app/pages/AdvancedSearchForm.php:96
 msgid "AdvancedSearchForm_TIndex"
 msgstr "Valitse taivutusindeksi"
 
-#: app/pages/AdvancedSearchForm.php:87
+#: app/pages/AdvancedSearchForm.php:108
 msgid "AdvancedSearchForm_AVIndex"
 msgstr "Valitse astevaihtelu"
 
-#: app/pages/AdvancedSearchForm.php:95
+#: app/pages/AdvancedSearchForm.php:120
 msgid "AdvancedSearchForm_WordGroup"
 msgstr "Valitse sanaluokka"
 
-#: app/pages/AdvancedSearchForm.php:104
+#: app/pages/AdvancedSearchForm.php:133
 msgid "AdvancedSearchForm_UsageScope"
 msgstr "Valitse käyttöala"
 
-#: app/pages/AdvancedSearchForm.php:113
+#: app/pages/AdvancedSearchForm.php:146
 msgid "Fill in at least one search field."
 msgstr "Täytä ainakin yksi hakukenttä."
 
-#: app/pages/AdvancedSearchForm.php:116 app/pages/AdvancedSearchForm.php:155
-#: app/pages/AdvancedSearchForm.php:164
+#: app/pages/AdvancedSearchForm.php:149 app/pages/AdvancedSearchForm.php:188
+#: app/pages/AdvancedSearchForm.php:197
 msgid "AdvancedSearchForm_SearchButton"
 msgstr "Hae"
 
-#: app/pages/AdvancedSearchForm.php:117 app/pages/AdvancedSearchForm.php:156
-#: app/pages/AdvancedSearchForm.php:165
+#: app/pages/AdvancedSearchForm.php:150 app/pages/AdvancedSearchForm.php:189
+#: app/pages/AdvancedSearchForm.php:198
 msgid "AdvancedSearchForm_ResetButton"
 msgstr "Tyhjennä"
 
-#: app/pages/AdvancedSearchForm.php:125
+#: app/pages/AdvancedSearchForm.php:158
 msgid "AdvancedSearchForm_FullText_Legend"
 msgstr "Koko teksti"
 
-#: app/pages/AdvancedSearchForm.php:130
+#: app/pages/AdvancedSearchForm.php:163
 msgid "AdvancedSearchForm_FullText"
 msgstr "Hae"
 
-#: app/pages/AdvancedSearchForm.php:133
+#: app/pages/AdvancedSearchForm.php:166
 msgid "AdvancedSearchForm_FullFromAll"
 msgstr "koko tekstistä"
 
-#: app/pages/AdvancedSearchForm.php:134
+#: app/pages/AdvancedSearchForm.php:167
 msgid "AdvancedSearchForm_FullFromDefinitions"
 msgstr "vain selitteistä"
 
-#: app/pages/AdvancedSearchForm.php:135
+#: app/pages/AdvancedSearchForm.php:168
 msgid "AdvancedSearchForm_FullFromExamples"
 msgstr "vain esimerkeistä"
 
-#: app/pages/AdvancedSearchForm.php:142
+#: app/pages/AdvancedSearchForm.php:175
 msgid "The search term must contain at least one character other than * or ?."
 msgstr "Hakuehdon tulee sisältää vähintään yksi muu merkki kuin * tai ?."
 
-#: app/pages/AdvancedSearchForm.php:147
+#: app/pages/AdvancedSearchForm.php:180
 msgid "AdvancedSearchForm_Lemma"
 msgstr "Hae myös taipuneita muotoja"
 
@@ -279,9 +278,17 @@ msgstr "Kielitoimiston sanakirja"
 msgid "search headword"
 msgstr "Kirjoita hakusana"
 
+#: app/pages/NoResults.php:16
+msgid "QuickSearchResults_NoResults_Message"
+msgstr "Haettua hakusanaa ei löytynyt."
+
 #: app/pages/SysException.php:16
 msgid "SysException_Caption"
 msgstr "Virhe (SysException)"
+
+#: app/pages/TermsOfUse.php:16
+msgid "TermsOfUse_Caption"
+msgstr "Käyttöehdot"
 
 #: app/pages/WordArticle.php:32
 msgid "Article_Viewtype"
@@ -389,23 +396,43 @@ msgstr "Kotimaisten kielten keskus"
 msgid "Footer_Kotus_www"
 msgstr "https://kotus.fi/"
 
-#: pub/Footer.php:25 pub/Footer.php:26
+#: pub/Footer.php:21
+msgid "Footer_Kotus_www_display"
+msgstr "kotus.fi"
+
+#: pub/Footer.php:22
+msgid "Footer_Kotus_Part_Of_OPH"
+msgstr "Kotimaisten kielten keskus on osa Opetushallitusta."
+
+#: pub/Footer.php:23
+msgid "Footer_OPH"
+msgstr "Opetushallitus"
+
+#: pub/Footer.php:23 pub/Footer.php:24
+msgid "Footer_OPH_www"
+msgstr "https://oph.fi"
+
+#: pub/Footer.php:24
+msgid "Footer_OPH_www_display"
+msgstr "oph.fi"
+
+#: pub/Footer.php:28 pub/Footer.php:29
 msgid "Footer_Cookies"
 msgstr "Evästekäytäntö"
 
-#: pub/Footer.php:28 pub/Footer.php:29
+#: pub/Footer.php:31 pub/Footer.php:32
 msgid "Footer_Accesibility"
 msgstr "Saavutettavuusseloste"
 
-#: pub/Footer.php:34
+#: pub/Footer.php:37
 msgid "Footer_Bibliography"
 msgstr "Bibliografiatiedot"
 
-#: pub/Footer.php:39
+#: pub/Footer.php:42
 msgid "Footer_Last_Updated"
 msgstr "Viimeksi päivitetty"
 
-#: pub/Footer.php:42 pub/Footer.php:43
+#: pub/Footer.php:45 pub/Footer.php:46
 msgid "Footer_Terms_of_use"
 msgstr "Käyttöehdot"
 
@@ -492,7 +519,8 @@ msgstr "kpl"
 #~ msgstr "Virhe"
 
 #~ msgid "Example's time span and source cannot be filled simultaneously."
-#~ msgstr "Esimerkin ajanjaksolla ja lähdekoodilla ei voi hakea samanaikaisesti."
+#~ msgstr ""
+#~ "Esimerkin ajanjaksolla ja lähdekoodilla ei voi hakea samanaikaisesti."
 
 #~ msgid "AdvancedSearchForm_SubKeyword"
 #~ msgstr "Hae alihakusanoista"
@@ -535,9 +563,6 @@ msgstr "kpl"
 
 #~ msgid "Share this dictionary"
 #~ msgstr "Jaa julkaisu"
-
-#~ msgid "References_Caption"
-#~ msgstr "Lähteet"
 
 #~ msgid "Navi_References"
 #~ msgstr "Lähteet"
@@ -635,8 +660,14 @@ msgstr "kpl"
 #~ msgid "Unable to send feedback"
 #~ msgstr "Palautteen lähettäminen ei onnistu"
 
-#~ msgid "SMS was unable to deliver your feedback towards. Possible reason could be a temporary problem in host's email system. Please retry or try again later."
-#~ msgstr "SMS ei onnistunut välittämään palautettasi eteenpäin. Mahdollinen syy saattaa olla tilapäinen häiriö isäntäkoneen e-mail -järjestelmässä. Ole hyvä ja yritä nyt tai myöhemmin uudelleen. "
+#~ msgid ""
+#~ "SMS was unable to deliver your feedback towards. Possible reason could be "
+#~ "a temporary problem in host's email system. Please retry or try again "
+#~ "later."
+#~ msgstr ""
+#~ "SMS ei onnistunut välittämään palautettasi eteenpäin. Mahdollinen syy "
+#~ "saattaa olla tilapäinen häiriö isäntäkoneen e-mail -järjestelmässä. Ole "
+#~ "hyvä ja yritä nyt tai myöhemmin uudelleen. "
 
 #~ msgid "Given page number is invalid."
 #~ msgstr "Annettua sivunumeroa ei löydy."
@@ -651,7 +682,10 @@ msgstr "kpl"
 #~ msgstr "Palaute"
 
 #~ msgid "FeedBackForm_Text"
-#~ msgstr "Oheisella lomakkeella voit antaa kaikenlaista Vanhan kirjasuomen sanakirjaan liittyvää palautetta. Käytämme ajatuksiasi ja mielipiteitäsi sanakirjan sisällön parantamiseen ja käyttöliittymän kehittämiseen."
+#~ msgstr ""
+#~ "Oheisella lomakkeella voit antaa kaikenlaista Vanhan kirjasuomen "
+#~ "sanakirjaan liittyvää palautetta. Käytämme ajatuksiasi ja mielipiteitäsi "
+#~ "sanakirjan sisällön parantamiseen ja käyttöliittymän kehittämiseen."
 
 #~ msgid "FeedBackForm_Errors"
 #~ msgstr "Lomakkeessa havaittiin seuraavat virheet"
@@ -908,11 +942,20 @@ msgstr "kpl"
 #~ msgid "Matching search results were not found"
 #~ msgstr "Hakua vastaavia artikkeleita ei löytynyt"
 
-#~ msgid "The dictionary contains so far word articles and it's related forms only between alphabets"
-#~ msgstr "Sanakirja sisältää toistaiseksi sana-artikkelit ja niihin liittyvät asut vain aakkosväliltä"
+#~ msgid ""
+#~ "The dictionary contains so far word articles and it's related forms only "
+#~ "between alphabets"
+#~ msgstr ""
+#~ "Sanakirja sisältää toistaiseksi sana-artikkelit ja niihin liittyvät asut "
+#~ "vain aakkosväliltä"
 
-#~ msgid "If no headword article is found you can search meanings and examples using Advanced Search."
-#~ msgstr "Jos haetusta sanasta ei ole sana-artikkelia, voi sanasta kuitenkin löytää tietoa merkityksenselitteistä ja esimerkeistä käyttämällä Tarkennettu haku -lomaketta."
+#~ msgid ""
+#~ "If no headword article is found you can search meanings and examples "
+#~ "using Advanced Search."
+#~ msgstr ""
+#~ "Jos haetusta sanasta ei ole sana-artikkelia, voi sanasta kuitenkin löytää "
+#~ "tietoa merkityksenselitteistä ja esimerkeistä käyttämällä Tarkennettu "
+#~ "haku -lomaketta."
 
 #~ msgid "Institute for the Languages of Finland"
 #~ msgstr "Kotimaisten kielten keskus"

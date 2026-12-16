@@ -51,6 +51,11 @@ switch ($page) {
 		new SearchController("showQuickSearchResults");
 		break;
 
+	// PIKAHAKU: ei tuloksia
+	case "noresults":
+		new SearchController("showNoSearchResults");
+		break;
+
 	// TARKENNETTU HAKU: lomake
 	case "advsearchform":
 		new SearchController("showAdvancedSearchForm");
@@ -98,6 +103,10 @@ switch ($page) {
 		new PageController("showAbbreviations");
 		break;
 
+	case "kayttoehdot":
+		new PageController("showTermsOfUse");
+		break;
+		
 	// kielen vaihto
 	case "chlang":
 		changeCurrentLocale();

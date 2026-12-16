@@ -172,52 +172,31 @@ class PageController extends Controller {
 		
 		// Set some scripts to be used on a page.
 		$this->set("scripts", array("leftbar.js"));
-		
-		// Save (possible) subpage id.
-		$this->set("subpage", isset($_GET['sp']) ? intval($_GET['sp']) : 1);
-		
-		// Select page to be rendered.
-		switch($this->get("subpage")) {
-			case 2:
-				$page = "Abbreviations2";
-				break;
 				
-			case 3:
-				$page = "Abbreviations3";
-				break;
-				
-			case 4:
-				$page = "Abbreviations4";
-				break;
-				
-			default:
-				$page = "Abbreviations";
-		}
-		
 		// Render a page to the user.
 		$view->header()->navi();
 		echo "<div class=\"palstat\">";
-		$view->leftbar()->content($page);
+		$view->leftbar()->content("Abbreviations");
 		echo "</div>";
 		$view->footer();
 		
 	}
 
-	public function showReferences() {
+	// Käyttöehdot
+	public function showTermsOfUse() {
 		
 		global $cfg;
 
 		// Set a view to be used.
 		$view = $this->setView("PageView");
-
-		// Tarvitaan aakkosvalin tulostamista varten / 5.2.2020 OL
 		// Set a model to be used.
 		$model = $this->setModel("PageModel");
+
 		// Set last update date from the config.
 		$this->set("last_update", $cfg['KS']['LAST_UPDATE']);
 		
 		// Set a page title.
-		$view->set("title", _("References_HTML_Title"));
+		$view->set("title", _("TermsOfUse_HTML_Title"));
 		
 		// Set some scripts to be used on a page.
 		$this->set("scripts", array("leftbar.js"));
@@ -225,13 +204,11 @@ class PageController extends Controller {
 		// Render a page to the user.
 		$view->header()->navi();
 		echo "<div class=\"palstat\">";
-		$view->leftbar()->content("References");
+		$view->leftbar()->content("TermsOfUse");
 		echo "</div>";
 		$view->footer();
 		
-	}
-
-
+	}	
 	
 	public function showException() {
 		
