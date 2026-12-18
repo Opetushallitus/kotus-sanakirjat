@@ -10,7 +10,8 @@
 # session RCEs CVE-2026-126714 / CVE-2026-115560 (the app uses sessions), the
 # SOAP flaws CVE-2026-15353 / CVE-2026-129506 and the date use-after-free
 # CVE-2026-129496 - don't go below it.
-FROM php:8.3.37-apache
+# December 2026 security update 8.3.38
+FROM php:8.3.38-apache
 
 # ECS's containerPort for this service is fixed at 8080 (see infra/bin/infra.ts,
 # WebEcsService) - the image's default of 80 needs to move to match.
