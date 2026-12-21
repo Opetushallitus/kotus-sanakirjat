@@ -74,10 +74,6 @@ else {
 	<form id="search-form" action="./?p=advsearchresults" method="post">
 	
 	<div class="search-form-grid">
-		<label for="search-form-keyword"><?= _("AdvancedSearchChoose") ?></label>
-		<div>
-			&nbsp;
-		</div>
 
 		<label for="search-form-keyword"><?= _("AdvancedSearchForm_Keyword") ?></label>
 		<div>
@@ -100,6 +96,12 @@ else {
 				<img src="./pub/img/common/ohjeet.png" alt="<?= _("AdvancedSearchForm_Help") ?>" class="iconimg" />
 			</a>
 		</div>
+
+		<label for="search-form-keyword"><?= _("AdvancedSearchChoose") ?></label>
+		<div>
+			&nbsp;
+		</div>
+
 		<label for="search-form-word-group"><?= _("AdvancedSearchForm_WordGroup") ?></label>
 		<div>
 			<select id="search-form-word-group" name="word_group">
@@ -112,6 +114,7 @@ else {
 				} ?>
 			</select>
 		</div>
+
 		<label for="search-form-usage-scope"><?= _("AdvancedSearchForm_UsageScope") ?></label>
 		<div>
 			<select id="search-form-usage-scope" name="usage_scope">
@@ -124,6 +127,7 @@ else {
 				} ?>
 			</select>
 		</div>
+		
 		<label for="search-form-tindex"><?= _("AdvancedSearchForm_TIndex") ?></label>
 		<div>
 			<select id="search-form-tindex" name="tindex">
@@ -136,6 +140,7 @@ else {
 				} ?>
 			</select>
 		</div>
+		
 		<label for="search-form-avindex"><?= _("AdvancedSearchForm_AVIndex") ?></label>
 		<div>
 			<select id="search-form-avindex" name="avindex">
@@ -148,6 +153,7 @@ else {
 				} ?>
 			</select>
 		</div>
+		
 	</div>
 	<span id="search-form-error" style=""><?= _("Fill in at least one search field.") ?></span>
 	<div>&nbsp;</div>
