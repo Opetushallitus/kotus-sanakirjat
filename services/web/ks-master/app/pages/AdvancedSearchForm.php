@@ -99,7 +99,7 @@ else {
 
 		<label for="search-form-keyword"><?= _("AdvancedSearchChoose") ?></label>
 		<div>
-			&nbsp;
+			<select style="visibility:hidden;"></select>
 		</div>
 
 		<label for="search-form-word-group"><?= _("AdvancedSearchForm_WordGroup") ?></label>
@@ -153,7 +153,7 @@ else {
 				} ?>
 			</select>
 		</div>
-		
+
 	</div>
 	<span id="search-form-error" style=""><?= _("Fill in at least one search field.") ?></span>
 	<div>&nbsp;</div>
