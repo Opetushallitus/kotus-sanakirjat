@@ -82,7 +82,7 @@ export class AlbStack extends cdk.Stack {
             protocol: elbv2.ApplicationProtocol.HTTPS,
             open: false,
             certificates: [this.certificate],
-            sslPolicy: elbv2.SslPolicy.TLS12,
+            sslPolicy: elbv2.SslPolicy.TLS13_12_PQ,
         });
 
 
