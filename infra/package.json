@@ -31,7 +31,7 @@
     "typescript-eslint": "^8.23.0"
   },
   "dependencies": {
-    "aws-cdk-lib": "2.273.0",
+    "aws-cdk-lib": "2.280.0",
     "constructs": "^10.4.2",
     "lodash": "^4.17.21",
     "source-map-support": "^0.5.21"
